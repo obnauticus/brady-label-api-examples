@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "spoolstead-brady-labels",
+  "version": "1.0.0",
+  "description": "Check Brady printer setup, inspect sample barcode PDFs and prepare Spoolstead REST requests from work orders. This integration uses synthetic examples. It never sends jobs to a printer or signs in to a production workspace.",
+  "author": {
+    "name": "Spoolstead Software",
+    "email": "support@spoolstead.com",
+    "url": "https://spoolstead.com"
+  },
+  "homepage": "https://spoolstead.com/integrations/mcp",
+  "keywords": [
+    "Brady printers",
+    "barcode labels",
+    "manufacturing",
+    "Spoolstead",
+    "work orders",
+    "Code 128"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Spoolstead for Brady labels",
+        "shortDescription": "Check barcode label requests",
+        "longDescription": "Check Brady printer setup, inspect sample barcode PDFs and prepare Spoolstead REST requests from work orders. This integration uses synthetic examples. It never sends jobs to a printer or signs in to a production workspace.",
+        "developerName": "Spoolstead Software",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://spoolstead.com/integrations/mcp",
+        "supportURL": "https://spoolstead.com/support",
+        "privacyPolicyURL": "https://spoolstead.com/privacy",
+        "termsOfServiceURL": "https://spoolstead.com/terms",
+        "brandColor": "#007669",
+        "logo": "./assets/spoolstead.svg",
+        "composerIcon": "./assets/spoolstead.svg",
+        "defaultPrompt": [
+          "Check the Windows print path for a Brady i7500.",
+          "Show me a sample Code 128 label and its expected scan.",
+          "Check a Spoolstead work-order CSV for duplicate requests."
+        ]
+      }
+    }
+  },
+  "repository": "https://github.com/obnauticus/brady-label-api-examples"
+}

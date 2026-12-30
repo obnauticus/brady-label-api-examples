@@ -1,0 +1,18 @@
+{
+  "name": "spoolstead-software",
+  "metadata": {
+    "description": "Spoolstead tools for preparing and reviewing Brady label workflows."
+  },
+  "owner": {
+    "name": "Spoolstead Software",
+    "email": "support@spoolstead.com",
+    "url": "https://spoolstead.com"
+  },
+  "plugins": [
+    {
+      "name": "spoolstead-brady-labels",
+      "source": "./",
+      "description": "Check Brady printer setup, inspect sample barcode PDFs and prepare Spoolstead REST requests from work orders. This integration uses synthetic examples. It never sends jobs to a printer or signs in to a production workspace."
+    }
+  ]
+}

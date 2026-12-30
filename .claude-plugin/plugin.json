@@ -1,0 +1,26 @@
+{
+  "name": "spoolstead-brady-labels",
+  "version": "1.0.0",
+  "description": "Check Brady printer setup, inspect sample barcode PDFs and prepare Spoolstead REST requests from work orders. This integration uses synthetic examples. It never sends jobs to a printer or signs in to a production workspace.",
+  "author": {
+    "name": "Spoolstead Software",
+    "email": "support@spoolstead.com",
+    "url": "https://spoolstead.com"
+  },
+  "homepage": "https://spoolstead.com/integrations/mcp",
+  "keywords": [
+    "Brady printers",
+    "barcode labels",
+    "manufacturing",
+    "Spoolstead",
+    "work orders",
+    "Code 128"
+  ],
+  "mcpServers": {
+    "spoolstead": {
+      "type": "http",
+      "url": "https://spoolstead.com/tools/mcp"
+    }
+  },
+  "repository": "https://github.com/obnauticus/brady-label-api-examples"
+}

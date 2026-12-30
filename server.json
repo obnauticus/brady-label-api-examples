@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.spoolstead/brady-labels",
+  "title": "Spoolstead for Brady labels",
+  "version": "1.0.0",
+  "websiteUrl": "https://spoolstead.com/integrations/mcp",
+  "description": "Check Brady printer setup, inspect barcode samples and prepare Spoolstead label requests.",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spoolstead.com/tools/mcp"
+    }
+  ]
+}

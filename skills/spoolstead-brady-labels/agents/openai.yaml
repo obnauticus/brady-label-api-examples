@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spoolstead for Brady labels"
+  short_description: "Prepare Brady label API requests from work orders"
+  default_prompt: "Use $spoolstead-brady-labels to prepare one proof request from the sample work order and check the serial number without printing."
