@@ -8,6 +8,10 @@
     "email": "support@spoolstead.com",
     "url": "https://spoolstead.com"
   },
+  "documentationUrl": "https://spoolstead.com/guides/automate-brady-labels",
+  "supportUrl": "https://spoolstead.com/support",
+  "privacyPolicyUrl": "https://spoolstead.com/privacy",
+  "termsOfServiceUrl": "https://spoolstead.com/terms",
   "homepage": "https://spoolstead.com/integrations/mcp",
   "repository": "https://github.com/obnauticus/brady-label-api-examples",
   "icon": "./.claude-plugin/icon.png",

@@ -14,7 +14,7 @@ The fixed [assembly PDF](https://spoolstead.com/media/assembly.pdf) is 3 × 2 in
 
 ## What leaves your device
 
-The plugin uses the [public Spoolstead connector](https://spoolstead.com/integrations/mcp). It sends only the selected tool and its arguments to Spoolstead. Use synthetic examples. Keep customer identifiers, production orders, files and credentials out of prompts. See the [privacy policy](https://spoolstead.com/privacy).
+The plugin uses the [public Spoolstead connector](https://spoolstead.com/integrations/mcp). It sends only the selected tool and its arguments to Spoolstead. Use synthetic examples. Keep customer identifiers, production orders, files and credentials out of prompts. Spoolstead processes tool arguments in memory and discards them after the request. For rate limiting, it counts requests by a hash of the network address in one-minute windows. See the [privacy policy](https://spoolstead.com/privacy) and [terms](https://spoolstead.com/terms).
 
 The connector is read-only. It cannot inspect a device, charge credits, sign into a workspace, create a custom PDF or queue a print. Actual generation requires separate, metered access. Test stock, driver and scan quality at your station before production.
 
