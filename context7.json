@@ -1,0 +1,12 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Spoolstead Label API",
+  "description": "REST API and MCP examples for Brady printer workflows. Prepare manufacturing work orders from CSV, preserve Code 128 serial numbers, retrieve a barcode label PDF, and retry a generation safely with Python, Claude Code or Codex.",
+  "folders": ["docs"],
+  "rules": [
+    "Keep serial numbers as strings so leading zeros survive parsing and barcode generation.",
+    "Use the public MCP tools with synthetic data only. Workspace credentials belong on a trusted server.",
+    "Persist one Idempotency-Key and request body per intended label generation. Reuse both on retry.",
+    "A proof-bench PDF is for review. Physical delivery is a separate operation that requires operator approval."
+  ]
+}
