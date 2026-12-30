@@ -1,0 +1,21 @@
+{
+  "name": "spoolstead-work-orders",
+  "displayName": "Spoolstead Work Orders",
+  "version": "1.0.0",
+  "description": "Prepare barcode label requests for Brady printer workflows. Check a printer model, inspect a sample PDF and verify a serial number with Spoolstead’s read-only MCP tools.",
+  "author": {
+    "name": "Spoolstead Software",
+    "email": "support@spoolstead.com",
+    "url": "https://spoolstead.com"
+  },
+  "homepage": "https://spoolstead.com/integrations/mcp",
+  "repository": "https://github.com/obnauticus/brady-label-api-examples",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["Brady", "work orders", "barcode labels", "manufacturing", "Code 128", "Spoolstead"],
+  "mcpServers": {
+    "spoolstead": {
+      "type": "http",
+      "url": "https://spoolstead.com/tools/mcp"
+    }
+  }
+}
